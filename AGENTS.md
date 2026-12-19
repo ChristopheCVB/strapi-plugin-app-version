@@ -1,8 +1,8 @@
 # Repository Guidelines
 
-## Project Structure & Module Organization
+Read the [README](README.md) for the plugin’s purpose, configuration, and API behavior.
 
-This TypeScript plugin displays application version information in Strapi v5 settings.
+## Project Structure & Module Organization
 
 - `admin/src/`: React pages, components, translations, and translation helpers; `index.ts` registers the admin integration.
 - `server/src/`: controllers, routes, configuration validation, and lifecycle hooks; `index.ts` exports the server integration.

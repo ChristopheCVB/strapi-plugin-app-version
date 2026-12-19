@@ -18,27 +18,22 @@
   <img style="width: 100%; height: auto;" src="assets/preview.png" alt="UI preview" />
 </div>
 
-A plugin for [Strapi Headless CMS](https://github.com/strapi/strapi) that displays your app version in the Strapi settings
+App Version is a plugin for [Strapi v5](https://github.com/strapi/strapi) that shows the host application’s configured version under **Settings → App Version**. The settings page also displays a date and a **More information** link when the host supplies them.
 
-## Features
-- Display your app version in the Strapi settings
+## Configuration
 
-## Usage
+Set the plugin options under `app-version.config` in the host application’s `config/plugins.ts`.
 
-To configure the **App Version** plugin, add your configuration to the plugin settings. The configuration consist of an object with the version:
+| Option | Value |
+| --- | --- |
+| `version` | A non-empty string identifying the host application’s version. Defaults to `unknown`. |
+| `date` | Optional ISO datetime, such as `2026-01-06T12:00:00Z`. The settings page formats it using the browser’s locale. |
+| `url` | Optional URL for the **More information** link. |
 
-```typescript
-type Config = {
-  version: string
-}
-```
-
-### Example Configuration
+This example passes the host application’s `package.json` version explicitly.
 
 ```typescript
 // config/plugins.ts
-import type { Config as AppVersionConfig } from 'strapi-plugin-app-version/dist/server/src/config'
-
 import packageJson from '../package.json'
 
 export default () => ({
@@ -46,10 +41,14 @@ export default () => ({
     enabled: true,
     config: {
       version: packageJson.version,
-    } satisfies AppVersionConfig,
+    },
   }
 })
 ```
+
+## API
+
+The plugin registers a read-only `GET /config` route in both the admin and Content API. Both return `version` and any configured `date` and `url`. The settings page calls the authenticated admin route. The Content API route uses the host’s Strapi Content API settings.
 
 ## Development
 
