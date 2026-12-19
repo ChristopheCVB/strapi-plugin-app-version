@@ -35,3 +35,17 @@ Vitest runs in a Node environment and discovers `server/src/__tests__/**/*.test.
 ## Commit & Pull Request Guidelines
 
 Use the Conventional Commit pattern found in history: `fix: ...`, `chore(deps): ...`, or `chore(ci): ...`. Keep commits focused. Target `main`; describe the change and validation, link relevant issues, and include screenshots for visible admin changes. Before requesting review, pass both typechecks, lint, tests, build, and package verification, matching CI.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs are tracked in GitHub Issues for `ChristopheCVB/strapi-plugin-app-version`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the five default Matt Pocock triage labels. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+This repository uses a single-context layout with a root `GLOSSARY.md` and `docs/adr/`. See `docs/agents/domain.md`.
