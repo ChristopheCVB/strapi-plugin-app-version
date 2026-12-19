@@ -1,0 +1,12 @@
+{
+  "extends": "@strapi/typescript-utils/tsconfigs/server",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": ".",
+    "outDir": "dist",
+    "strict": true
+  },
+  "include": ["config/**/*.ts", "src/**/*.ts"],
+  "exclude": ["node_modules", "dist", "build"]
+}

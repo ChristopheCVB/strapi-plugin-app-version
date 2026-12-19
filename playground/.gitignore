@@ -1,0 +1,8 @@
+.env*
+!.env.example
+.cache/
+.strapi/
+.strapi-updater.json
+.tmp/
+*.tsbuildinfo
+types/generated/
