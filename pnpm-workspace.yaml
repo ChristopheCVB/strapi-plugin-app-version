@@ -2,8 +2,8 @@ packages:
   - playground
 
 catalog:
-  '@strapi/strapi': 5.65.0
-  '@strapi/typescript-utils': 5.65.0
+  '@strapi/strapi': 5.66.0
+  '@strapi/typescript-utils': 5.66.0
   '@types/react': 18.3.28
   '@types/react-dom': 18.3.7
   typescript: 5.9.3
