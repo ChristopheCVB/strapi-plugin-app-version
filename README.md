@@ -62,6 +62,8 @@ pnpm install --frozen-lockfile
 
 Mise installs Node 22 and enables Corepack, which selects the pnpm version declared in `package.json`.
 
+The repository includes a private [Strapi playground](playground/README.md) with SQLite and the local plugin. After the one-time setup, run `pnpm playground:dev` and open <http://127.0.0.1:1337/admin> to check **Settings → App Version**.
+
 ```sh
 pnpm typecheck:front
 pnpm typecheck:back
@@ -71,4 +73,4 @@ pnpm build
 pnpm verify
 ```
 
-Pull requests and releases share CI: setup, parallel typecheck/lint/test jobs, then build and verify. The release job installs dependencies, builds, verifies, and publishes as before.
+Pull request and release CI also builds, typechecks, and smoke-tests the playground.

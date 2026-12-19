@@ -1,0 +1,27 @@
+{
+  "name": "app-version-playground",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "develop": "strapi develop --no-install-deps",
+    "build": "strapi build",
+    "start": "strapi start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@strapi/strapi": "5.65.0",
+    "better-sqlite3": "13.2.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.6",
+    "strapi-plugin-app-version": "workspace:*",
+    "styled-components": "6.7.0"
+  },
+  "devDependencies": {
+    "@strapi/typescript-utils": "5.65.0",
+    "@types/node": "26.6.11",
+    "@types/react": "18.3.28",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.9.3"
+  }
+}

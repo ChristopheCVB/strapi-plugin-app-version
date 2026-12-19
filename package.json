@@ -70,7 +70,12 @@
     "lint:fix": "eslint . --fix",
     "test": "vitest",
     "test:watch": "vitest watch",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "playground:dev": "nodemon --watch admin/src --watch server/src --ext ts,tsx,js,json,css,svg --delay 500ms --signal SIGTERM --exec \"pnpm build && pnpm --dir playground develop\"",
+    "playground:build": "pnpm build && pnpm --dir playground build",
+    "playground:start": "pnpm --dir playground start",
+    "playground:smoke": "vitest run --config playground/vitest.config.ts",
+    "typecheck:playground": "pnpm --dir playground typecheck"
   },
   "dependencies": {
     "@strapi/design-system": "^2.2.2",
@@ -92,6 +97,7 @@
     "@vitest/coverage-v8": "^4.1.10",
     "eslint": "^10.6.0",
     "globals": "^17.7.0",
+    "nodemon": "3.1.14",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.30.3",
