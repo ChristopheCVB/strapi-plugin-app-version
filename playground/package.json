@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@strapi/strapi": "5.65.0",
+    "@strapi/strapi": "catalog:",
     "better-sqlite3": "13.2.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
@@ -18,10 +18,10 @@
     "styled-components": "6.7.0"
   },
   "devDependencies": {
-    "@strapi/typescript-utils": "5.65.0",
+    "@strapi/typescript-utils": "catalog:",
     "@types/node": "26.6.11",
-    "@types/react": "18.3.28",
-    "@types/react-dom": "18.3.7",
-    "typescript": "5.9.3"
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "typescript": "catalog:"
   }
 }
