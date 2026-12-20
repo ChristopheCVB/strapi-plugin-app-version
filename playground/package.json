@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@strapi/typescript-utils": "catalog:",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "typescript": "catalog:"
