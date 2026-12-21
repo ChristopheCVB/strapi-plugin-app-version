@@ -20,7 +20,7 @@
 
 App Version is a plugin for [Strapi v5](https://github.com/strapi/strapi) that shows the host application’s configured version under **Settings → App Version**. The settings page also displays a date and a **More information** link when the host supplies them.
 
-The plugin requires Node.js 22.19.0 or later, in line with the runtime dependencies resolved for Strapi 5.66.0.
+The plugin requires Node.js 22.0.0 or later. Your Strapi application's dependencies may require a newer Node.js version.
 
 ## Configuration
 
@@ -62,7 +62,7 @@ mise install
 pnpm install --frozen-lockfile
 ```
 
-Mise reads the development Node version from `devEngines.runtime` in `package.json` and enables Corepack, which selects the pinned pnpm version.
+Development and CI use Node.js 22.24.0. Mise reads this pin from `devEngines.runtime` in `package.json` and enables Corepack, which selects the pinned pnpm version. Undici in the repository's locked Strapi 5.66.0 dependency tree requires Node.js 22.19.0 or later.
 
 The repository includes a private [Strapi playground](playground/README.md) with SQLite and the local plugin. After the one-time setup, run `pnpm playground:dev` and open <http://127.0.0.1:1337/admin> to check **Settings → App Version**.
 
