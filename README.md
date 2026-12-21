@@ -20,6 +20,8 @@
 
 App Version is a plugin for [Strapi v5](https://github.com/strapi/strapi) that shows the host application’s configured version under **Settings → App Version**. The settings page also displays a date and a **More information** link when the host supplies them.
 
+The plugin requires Node.js 22.19.0 or later, in line with the runtime dependencies resolved for Strapi 5.66.0.
+
 ## Configuration
 
 Set the plugin options under `app-version.config` in the host application’s `config/plugins.ts`.
@@ -60,7 +62,7 @@ mise install
 pnpm install --frozen-lockfile
 ```
 
-Mise installs Node 22 and enables Corepack, which selects the pnpm version declared in `package.json`.
+Mise reads the development Node version from `devEngines.runtime` in `package.json` and enables Corepack, which selects the pinned pnpm version.
 
 The repository includes a private [Strapi playground](playground/README.md) with SQLite and the local plugin. After the one-time setup, run `pnpm playground:dev` and open <http://127.0.0.1:1337/admin> to check **Settings → App Version**.
 
@@ -73,4 +75,6 @@ pnpm build
 pnpm verify
 ```
 
-Pull request and release CI also builds, typechecks, and smoke-tests the playground.
+Pull requests and releases run the same CI. After setup, typechecking, lint, and tests run in parallel. The build job then builds and verifies the plugin and uses that build to build, typecheck, and smoke-test the playground. The `ci / validate` check reports the result of every CI job and passes only when they all succeed.
+
+Publishing a tagged GitHub release runs CI before a separate npm publishing job. That job uses the shared setup with the mise and pnpm store caches disabled, builds and verifies the package, and publishes to the npm registry through OIDC trusted publishing.
