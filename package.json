@@ -113,7 +113,14 @@
     "styled-components": "^6.4.3"
   },
   "engines": {
-    "node": ">=22.22.1"
+    "node": ">=22.19.0"
   },
-  "packageManager": "pnpm@11.10.0"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "22.24.0",
+      "onFail": "warn"
+    }
+  },
+  "packageManager": "pnpm@12.30.1"
 }

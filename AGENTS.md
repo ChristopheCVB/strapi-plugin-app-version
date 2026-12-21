@@ -13,7 +13,7 @@ Read the [README](README.md) for the plugin’s purpose, configuration, and API 
 
 ## Build, Test, and Development Commands
 
-Use Node 22 (minimum `22.22.1`) and the pnpm version pinned in `package.json`. Set up with `mise trust`, `mise install`, then `pnpm install --frozen-lockfile`.
+Use the Node version pinned in `devEngines.runtime` and the pnpm version pinned in `package.json`. Set up with `mise trust`, `mise install`, then `pnpm install --frozen-lockfile`. The plugin's consumer minimum is declared separately in `engines.node`.
 
 - `pnpm watch`: rebuild the plugin as source changes.
 - `pnpm watch:link`: develop against a linked local Strapi application.
