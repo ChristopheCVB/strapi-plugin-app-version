@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.7.4](https://github.com/ChristopheCVB/strapi-plugin-app-version/compare/v0.7.3...v0.7.4) (2026-12-23)
+
+
+### Bug Fixes
+
+* **ci:** use mise for npm releases ([#274](https://github.com/ChristopheCVB/strapi-plugin-app-version/issues/274)) ([faa6691](https://github.com/ChristopheCVB/strapi-plugin-app-version/commit/faa66915781fbcacbf11c19966028e8dbacd941a))
+* **deps:** bump the npm-minor-patch group across 1 directory with 4 updates ([#281](https://github.com/ChristopheCVB/strapi-plugin-app-version/issues/281)) ([1a8faf8](https://github.com/ChristopheCVB/strapi-plugin-app-version/commit/1a8faf84ac143499e4db49ac60f5daff8f66362b))
+* **deps:** bump the npm-minor-patch group across 1 directory with 5 updates ([#258](https://github.com/ChristopheCVB/strapi-plugin-app-version/issues/258)) ([c04445e](https://github.com/ChristopheCVB/strapi-plugin-app-version/commit/c04445ea2b53df2d421a3ee795bde3e77c8f504b))
+* **deps:** bump the npm-minor-patch group across 1 directory with 6 updates ([#271](https://github.com/ChristopheCVB/strapi-plugin-app-version/issues/271)) ([b354abd](https://github.com/ChristopheCVB/strapi-plugin-app-version/commit/b354abda11b614a2597e8124f432b4c8f4b005d7))
+* **deps:** bump the npm-minor-patch group across 1 directory with 7 updates ([#248](https://github.com/ChristopheCVB/strapi-plugin-app-version/issues/248)) ([bcd6fa9](https://github.com/ChristopheCVB/strapi-plugin-app-version/commit/bcd6fa993198a56e536c8ff6022ec55db5dc2c11))
+* **deps:** bump the npm-minor-patch group across 1 directory with 9 updates ([#264](https://github.com/ChristopheCVB/strapi-plugin-app-version/issues/264)) ([836bdc9](https://github.com/ChristopheCVB/strapi-plugin-app-version/commit/836bdc98df73b0a4f0b59b0cc81788b25e9d44c3))
+* preserve Node.js 22 consumer compatibility ([#275](https://github.com/ChristopheCVB/strapi-plugin-app-version/issues/275)) ([4c9bee5](https://github.com/ChristopheCVB/strapi-plugin-app-version/commit/4c9bee502a6c091eee2b79368f028cb0472f8dbc))
+* Update dependabot prefixes ([932d035](https://github.com/ChristopheCVB/strapi-plugin-app-version/commit/932d03581b0baa35d4f87938f3f26f692ac16e1e))
+
 ## [0.7.3](https://github.com/ChristopheCVB/strapi-plugin-app-version/compare/v0.7.2...v0.7.3) (2026-07-09)
 
 
