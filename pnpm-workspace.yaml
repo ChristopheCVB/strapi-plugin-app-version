@@ -6,7 +6,7 @@ catalog:
   '@strapi/typescript-utils': 5.67.0
   '@types/react': 18.3.28
   '@types/react-dom': 18.3.7
-  typescript: 5.9.3
+  typescript: 7.0.2
 
 allowBuilds:
   '@swc/core': true
