@@ -19,6 +19,11 @@ updates:
       include: "scope"
 
     groups:
+      vitest:
+        patterns:
+          - "vitest"
+          - "@vitest/coverage-v8"
+
       npm-minor-patch:
         patterns:
           - "*"
